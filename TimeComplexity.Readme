@@ -1,0 +1,80 @@
+/*
+==================== DSA COMPLEXITY NOTES ====================
+
+🕒 TIME COMPLEXITY:
+----------------------------------
+Time complexity tells how the runtime grows when input size (n) increases.
+We ignore constants and lower-order terms.
+
+Common Orders:
+
+O(1)   -> Constant time
+O(log n) -> Binary search
+O(n)   -> Single loop
+O(n log n) -> Merge sort
+O(n^2) -> Two nested loops
+O(n^3) -> Three nested loops
+O(2^n) -> Recursion / subsets
+O(n!)  -> Permutations
+
+------------------------------------------------------------
+
+📦 SPACE COMPLEXITY:
+----------------------------------
+Extra memory used by algorithm (excluding input).
+
+O(1) -> constant extra space
+O(n) -> array / vector used
+O(n^2) -> 2D matrix
+Recursive calls also take stack space.
+
+------------------------------------------------------------
+
+⚡ 10^8 OPERATIONS RULE:
+----------------------------------
+In competitive programming:
+
+≈ 10^8 operations per second is safe.
+
+Use this to choose algorithm:
+
+n <= 10^5      → O(n) or O(n log n)
+n <= 10^4      → O(n^2)
+n <= 500       → O(n^3)
+n <= 20        → O(2^n)
+n <= 10        → O(n!)
+
+------------------------------------------------------------
+
+🧪 LOOP EXAMPLES:
+
+for(i=0;i<n;i++)           -> O(n)
+
+for(i=0;i<n;i++)
+  for(j=0;j<n;j++)        -> O(n^2)
+
+for(i=0;i<n;i++)
+  for(j=i;j<n;j++)        -> O(n^2)
+
+while(n>0){ n/=2; }       -> O(log n)
+
+------------------------------------------------------------
+
+🧠 RECURSION:
+
+f(n) = f(n-1)             -> O(n)
+f(n) = 2*f(n/2)           -> O(n)
+Merge sort               -> O(n log n)
+
+------------------------------------------------------------
+
+📌 QUICK RULES:
+----------------------------------
+• Nested loops → multiply
+• Sequential loops → add → keep bigger one
+• Drop constants: O(2n) → O(n)
+• Input dominates memory usage
+• Recursion uses stack
+
+============================================================
+*/

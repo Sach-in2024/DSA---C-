@@ -1,0 +1,25 @@
+/*
+---- Binary Search (Short Notes) ----
+
+• Used on SORTED arrays.
+• Repeatedly divides search range into half.
+
+Time Complexity:
+Best  : O(1)
+Avg   : O(log n)
+Worst : O(log n)
+
+Space Complexity:
+Iterative → O(1)
+Recursive → O(log n) (stack)
+
+Mid Calculation:
+mid = low + (high - low) / 2
+
+Key Points:
+• Divide and conquer
+• Very efficient
+• Many variations (first/last, bounds, rotated arrays)
+
+----------------------------------
+*/

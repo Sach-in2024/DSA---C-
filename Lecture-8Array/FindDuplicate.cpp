@@ -63,3 +63,5 @@ int main(){
   
    cout << "Duplicate element is: " << findDupli(arr, n);
 }
+
+// One duplicate pr kaam krega

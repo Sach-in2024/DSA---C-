@@ -50,3 +50,6 @@ int main(){
 }
 
 // time complexity : O(n)
+
+// 1 2 3 2 1
+// 3

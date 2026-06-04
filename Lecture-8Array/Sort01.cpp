@@ -25,6 +25,8 @@ void sortOne(int arr[], int n){
   }
 }
 
+
+
 int main(){
   int arr[8] = {1,1,0,0,0,0,1,0};
 
@@ -32,3 +34,4 @@ int main(){
   printArray(arr,8);
 
 }
+
